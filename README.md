@@ -28,10 +28,6 @@ This repository contains Ansible playbooks for deploying a lightweight Kubernete
    ```bash
    ./scripts/deploy.sh
    ```
-   Or:
-   ```bash
-   make deploy
-   ```
 
 4. Verify the cluster:
    ```bash
@@ -46,6 +42,4 @@ This repository contains Ansible playbooks for deploying a lightweight Kubernete
 ├── roles/k3s/
 ├── scripts/
 ├── .gitignore
-├── README.md
-├── LICENSE
-└── Makefile
+└── README.md
