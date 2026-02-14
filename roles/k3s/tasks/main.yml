@@ -9,3 +9,8 @@
     url: "{{ k3s_install_script_url }}"
     dest: /tmp/k3s-install.sh
     mode: '0755'
+
+- name: Check if K3s is installed
+  stat:
+    path: /usr/local/bin/k3s
+  register: k3s_installed
