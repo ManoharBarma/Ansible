@@ -1,0 +1,20 @@
+---
+galaxy_info:
+  role_name: k3s
+  author: your_name
+  description: Install and configure K3s Kubernetes cluster
+  company: your_company
+  license: MIT
+  min_ansible_version: "2.10"
+  platforms:
+    - name: Ubuntu
+      versions:
+        - focal
+        - jammy
+  galaxy_tags:
+    - kubernetes
+    - k3s
+    - cluster
+    - automation
+
+dependencies: []
