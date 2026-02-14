@@ -1,0 +1,6 @@
+---
+# K3s installation defaults
+k3s_version: "latest"
+k3s_install_script_url: "https://get.k3s.io"
+k3s_server_port: 6443
+k3s_token_path: "/var/lib/rancher/k3s/server/node-token"

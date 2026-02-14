@@ -1,0 +1,13 @@
+---
+# Handlers for K3s role
+- name: Restart K3s service
+  systemd:
+    name: k3s
+    state: restarted
+  when: inventory_hostname in groups['master']
+
+- name: Restart K3s agent service
+  systemd:
+    name: k3s-agent
+    state: restarted
+  when: inventory_hostname in groups['workers']
