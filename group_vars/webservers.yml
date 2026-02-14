@@ -1,4 +1,0 @@
----
-# Variables for webservers group
-webpage_title: "Welcome to Our Web Server"
-webpage_content: "Managed by Ansible. Server-specific details below."

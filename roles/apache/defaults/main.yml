@@ -1,5 +1,0 @@
----
-apache_package: apache2
-apache_service: apache2
-webpage_title: "Hello from Ansible!"
-webpage_content: "This is a sample webpage deployed by Ansible."
