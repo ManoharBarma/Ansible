@@ -19,3 +19,9 @@
   command: /tmp/k3s-install.sh
   when: inventory_hostname in groups['master'] and not k3s_installed.stat.exists
   become: yes
+
+- name: Get K3s token from master
+  command: cat {{ k3s_token_path }}
+  register: k3s_token
+  when: inventory_hostname in groups['master']
+  become: yes
