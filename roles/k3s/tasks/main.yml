@@ -25,3 +25,13 @@
   register: k3s_token
   when: inventory_hostname in groups['master']
   become: yes
+
+- name: Set K3s token fact
+  set_fact:
+    k3s_token: "{{ k3s_token.stdout }}"
+  when: inventory_hostname in groups['master']
+
+- name: Set master IP
+  set_fact:
+    master_ip: "{{ inventory_hostname }}"
+  when: inventory_hostname in groups['master']
