@@ -34,7 +34,11 @@ This repository contains Ansible playbooks and roles for deploying a lightweight
    private_key_file = /path/to/your/private/key
    ```
 
-4. Run the deployment:
+4. Run the deployment script:
+   ```bash
+   ./scripts/deploy.sh
+   ```
+   Or manually:
    ```bash
    ansible-playbook playbooks/install_k3s.yml
    ```
