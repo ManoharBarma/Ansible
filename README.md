@@ -47,6 +47,5 @@ This repository contains Ansible playbooks for deploying a lightweight Kubernete
 ├── scripts/
 ├── .gitignore
 ├── README.md
-├── CHANGELOG.md
 ├── LICENSE
 └── Makefile
