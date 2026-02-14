@@ -3,3 +3,9 @@
   package:
     name: curl
     state: present
+
+- name: Download K3s install script
+  get_url:
+    url: "{{ k3s_install_script_url }}"
+    dest: /tmp/k3s-install.sh
+    mode: '0755'
