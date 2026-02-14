@@ -41,3 +41,11 @@
     k3s_token: "{{ hostvars[groups['master'][0]]['k3s_token'] }}"
     master_ip: "{{ hostvars[groups['master'][0]]['master_ip'] }}"
   when: inventory_hostname in groups['workers']
+
+- name: Install K3s on workers
+  command: /tmp/k3s-install.sh
+  environment:
+    K3S_URL: "https://{{ master_ip }}:{{ k3s_server_port }}"
+    K3S_TOKEN: "{{ k3s_token }}"
+  when: inventory_hostname in groups['workers']
+  become: yes
