@@ -1,1 +1,5 @@
 ---
+- name: Install curl
+  package:
+    name: curl
+    state: present
