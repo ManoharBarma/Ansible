@@ -1,0 +1,10 @@
+---
+- hosts: master
+  become: yes
+  roles:
+  - k3s
+
+- hosts: workers
+  become: yes
+  roles:
+  - k3s

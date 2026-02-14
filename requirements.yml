@@ -1,0 +1,5 @@
+# Ansible Galaxy requirements
+# Add any required collections here
+# collections:
+#   - name: community.kubernetes
+#     version: 2.0.1

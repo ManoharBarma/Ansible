@@ -1,0 +1,13 @@
+[local]
+localhost ansible_connection=local
+
+[master]
+3.7.58.131
+
+[workers]
+13.234.10.163
+13.202.82.45
+
+[webservers]
+3.7.58.131
+13.234.10.163
