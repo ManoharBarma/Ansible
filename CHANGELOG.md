@@ -13,6 +13,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Support for multi-node K3s clusters with master and worker nodes
 - Comprehensive README with setup and usage instructions
 - MIT License for open-source distribution
+- Contributing guidelines and code of conduct
+- GitHub issue and pull request templates
+- Pre-commit hooks for code quality
+- Makefile for common development tasks
+- Ansible collections requirements
 
 ### Changed
 - Enhanced K3s role to use variables for better configurability
