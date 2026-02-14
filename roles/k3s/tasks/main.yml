@@ -35,3 +35,9 @@
   set_fact:
     master_ip: "{{ inventory_hostname }}"
   when: inventory_hostname in groups['master']
+
+- name: Share token and IP to workers
+  set_fact:
+    k3s_token: "{{ hostvars[groups['master'][0]]['k3s_token'] }}"
+    master_ip: "{{ hostvars[groups['master'][0]]['master_ip'] }}"
+  when: inventory_hostname in groups['workers']
