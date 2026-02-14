@@ -42,6 +42,10 @@ This repository contains Ansible playbooks and roles for deploying a lightweight
    ```bash
    ./scripts/deploy.sh
    ```
+   Or use Make:
+   ```bash
+   make deploy
+   ```
    Or manually:
    ```bash
    ansible-playbook playbooks/install_k3s.yml
