@@ -14,3 +14,8 @@
   stat:
     path: /usr/local/bin/k3s
   register: k3s_installed
+
+- name: Install K3s on master
+  command: /tmp/k3s-install.sh
+  when: inventory_hostname in groups['master'] and not k3s_installed.stat.exists
+  become: yes
