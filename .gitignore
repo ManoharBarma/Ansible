@@ -1,0 +1,30 @@
+# Ansible
+*.retry
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Secrets (add your private keys here if committed accidentally)
+# *.pem
+# *.key
+
+# K3s binaries
+kubectl
+k3s
+
+# Python
+__pycache__/
+*.pyc
+
+# Ansible inventory with secrets
+inventory/hosts.local
