@@ -1,5 +1,9 @@
 # Ansible K3s Cluster Deployment
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Ansible](https://img.shields.io/badge/Ansible-2.10+-blue.svg)](https://ansible.com/)
+[![K3s](https://img.shields.io/badge/K3s-v1.24+-green.svg)](https://k3s.io/)
+
 This repository contains Ansible playbooks and roles for deploying a lightweight Kubernetes cluster using K3s on Ubuntu servers.
 
 ## Features
