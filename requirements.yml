@@ -1,5 +1,10 @@
 # Ansible Galaxy requirements
-# Add any required collections here
-# collections:
-#   - name: community.kubernetes
-#     version: 2.0.1
+collections:
+  - name: community.kubernetes
+    version: "2.0.2"
+  - name: ansible.posix
+    version: "1.5.4"
+
+# For development and testing
+  - name: ansible.netcommon
+    version: "4.1.0"
